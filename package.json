@@ -1,0 +1,17 @@
+{
+  "name": "teste-exemplo-glifi",
+  "version": "1.0.0",
+  "description": "teste automatizado da aplicação glifi",
+  "main": "index.js",
+  "scripts": {
+    "test:dev": "cypress run --env-file cypress.env.dev.json",
+    "test:hml": "cypress run --env-file cypress.env.hml.json",
+    "test:lab": "cypress run --env-file cypress.env.lab.json",
+    "test:open": "cypress open"
+  },
+  "author": "atilas santos",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^14.5.4"
+  }
+}
